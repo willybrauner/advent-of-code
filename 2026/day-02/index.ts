@@ -13,20 +13,17 @@ const useInput = (filename: 'input.test' | 'input'): Input =>
 
 const COLORS = 'roygbv'.split('')
 const part1 = (input: Input) => {
-  let index = 0
+  let distance = 0
   const findDistance = (inputColor: string) => {
-    let match = false
     let colorIndex = 0
-    while (!match) {
-      index++
-      colorIndex = index % COLORS.length
-      const currentColor = COLORS[colorIndex]
-      if (inputColor === currentColor) match = true
+    while (true) {
+      distance++
+      colorIndex = distance % COLORS.length
+      if (inputColor === COLORS[colorIndex]) break
     }
   }
-
   for (let i = 0; i < input.length; i++) findDistance(input[i])
-  return index
+  return distance
 }
 log(part1(useInput('input')))
 

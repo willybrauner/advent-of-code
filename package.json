@@ -2,10 +2,10 @@
   "name": "avent-of-code",
   "author": "Willy Brauner",
   "devDependencies": {
-    "@types/node": "^22.10.1",
-    "prettier": "^3.4.1",
-    "typescript": "^5.7.2",
-    "tsx": "^4.19.2"
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   },
   "prettier": {
     "semi": false,
